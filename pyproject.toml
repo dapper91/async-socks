@@ -1,0 +1,25 @@
+[project]
+name = "async-socks"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Dmitry Pershin",email = "dapper1291@gmail.com"}
+]
+readme = "README.md"
+requires-python = "^3.14"
+dependencies = [
+    "simio (>=1.1.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "mypy (>=1.20.1,<2.0.0)",
+    "pytest (>=9.0.3,<10.0.0)",
+    "pytest-asyncio (>=1.3.0,<2.0.0)",
+    "pre-commit (>=4.5.1,<5.0.0)"
+]
